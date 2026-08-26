@@ -1,0 +1,35 @@
+# --- R ---
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Ruserdata
+
+# --- renv (keep the lockfile, ignore the library itself) ---
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# --- Data (raw downloads can be huge; never commit them) ---
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.rds
+!data/processed/.gitkeep
+
+# --- Large/binary sequencing files, just in case ---
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.fq.gz
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Editor junk ---
+.vscode/
+*.swp
